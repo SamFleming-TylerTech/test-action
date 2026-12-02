@@ -21,7 +21,7 @@ concurrency:
 jobs:
   scan:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
-    uses: tyler-technologies-oss/external-action-shared-workflows/.github/workflows/security-scan.yml@feat/ai-supply-chain-review
+    uses: SamFleming-TylerTech/external-action-shared-workflows/.github/workflows/security-scan.yml@feat/ai-supply-chain-review
     with:
       default_branch: main
     secrets:

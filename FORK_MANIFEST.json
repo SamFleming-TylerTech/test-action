@@ -16,9 +16,9 @@
     "tracking_branch": "upstream-tracking"
   },
   "templates": {
-    "repo": "SamFleming-TylerTech/fork-sync-shared-workflow",
-    "ref": "feat/composite-action-analysis",
-    "url": "https://github.com/SamFleming-TylerTech/fork-sync-shared-workflow"
+    "repo": "SamFleming-TylerTech/external-action-shared-workflows",
+    "ref": "main",
+    "url": "https://github.com/SamFleming-TylerTech/external-action-shared-workflows"
   },
   "sync": {
     "last_synced_sha": "5af959870fa2dbb566dc64d47c3fcc481891cc13",
