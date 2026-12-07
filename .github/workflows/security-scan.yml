@@ -21,6 +21,6 @@ concurrency:
 jobs:
   scan:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
-    uses: SamFleming-TylerTech/external-action-shared-workflows/.github/workflows/security-scan.yml@tdo-17129-pin-shared-script-checkout
+    uses: SamFleming-TylerTech/external-action-shared-workflows/.github/workflows/security-scan.yml@tdo-17129-verify-manifest-identity
     with:
       default_branch: main

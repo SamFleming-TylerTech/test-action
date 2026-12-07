@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   sync:
-    uses: SamFleming-TylerTech/external-action-shared-workflows/.github/workflows/sync-upstream.yml@tdo-17129-pin-shared-script-checkout
+    uses: SamFleming-TylerTech/external-action-shared-workflows/.github/workflows/sync-upstream.yml@tdo-17129-verify-manifest-identity
     with:
       upstream_owner: uprightbass360
       upstream_repo: test-action
