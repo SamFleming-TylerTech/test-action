@@ -21,9 +21,6 @@ concurrency:
 jobs:
   scan:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
-    uses: SamFleming-TylerTech/external-action-shared-workflows/.github/workflows/security-scan.yml@feat/ai-supply-chain-review
+    uses: SamFleming-TylerTech/external-action-shared-workflows/.github/workflows/security-scan.yml@tdo-17129-pin-shared-script-checkout
     with:
       default_branch: main
-    secrets:
-      BEDROCK_API_KEY: ${{ secrets.BEDROCK_API_KEY }}
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

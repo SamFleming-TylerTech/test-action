@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   check-tags:
-    uses: SamFleming-TylerTech/external-action-shared-workflows/.github/workflows/sync-tags.yml@main
+    uses: SamFleming-TylerTech/external-action-shared-workflows/.github/workflows/sync-tags.yml@tdo-17129-pin-shared-script-checkout
     with:
       upstream_owner: uprightbass360
       upstream_repo: test-action
